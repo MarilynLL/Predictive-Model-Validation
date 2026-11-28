@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-28T11:40:00Z",
+  "_captured_run_id": "r_d4115730e9d1473c9a994542c843c56a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC STANDARD elapsed:",
+    "NOTE: The data set WORK.SALIDA has 12 observations and 3 variables.",
+    "NOTE: Output dataset written to: WORK.SALIDA_PEARSON",
+    "NOTE: PROC PRINT completed: 12 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
