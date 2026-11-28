@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bivariado_standardize_corr",
+  "source_file": "Bivariado.sas",
+  "source_blob_sha": "7711f78f5288fe79447bf709a4e2b23900629c9d",
+  "source_commit": "6e436257b18311a6db6063065f7f104dfcc111d0",
+  "notes": "PROC STANDARD + PROC CORR steps as written; PROC IMPORT of the local CSV replaced by a 12-row inline datalines sample (var1-var3); two PROC PRINTs added to show the corr output datasets."
+}

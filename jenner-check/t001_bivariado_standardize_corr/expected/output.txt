@@ -1,0 +1,39 @@
+                                                   The Jenner System             11:38 Saturday, November 28, 2026     1
+
+                                              Obs    var1    var2    var3
+
+                                                1    12.5     3.1     100
+                                                2    14.2     2.8     120
+                                                3     9.8     4.0      85
+                                                4    11.1     3.5      95
+                                                5    15.7     2.2     140
+                                                6    13.3     3.0     110
+                                                7     8.9     4.4      70
+                                                8    10.4     3.8      90
+                                                9    16.1     2.0     150
+                                               10    12.0     3.3     105
+                                               11    13.9     2.9     125
+                                               12     9.2     4.1      80
+
+                                                   The Jenner System             11:38 Saturday, November 28, 2026     2
+
+                        Obs    _TYPE_    _NAME_        var1            var2            var3
+
+                         1      MEAN               2.555826E-16    4.047688E-18    2.029626E-16
+                         2      STD                           1               1               1
+                         3      N                            12              12              12
+                         4      CORR      var1                1    -0.992364409    0.9825517186
+                         5      CORR      var2     -0.992364409               1    -0.981928257
+                         6      CORR      var3     0.9825517186    -0.981928257               1
+
+                                                   The Jenner System             11:38 Saturday, November 28, 2026     3
+
+                        Obs    _TYPE_    _NAME_        var1            var2            var3
+
+                         1      MEAN               2.555826E-16    4.047688E-18    2.029626E-16
+                         2      STD                           1               1               1
+                         3      N                            12              12              12
+                         4      CORR      var1                1              -1     0.986013986
+                         5      CORR      var2               -1               1    -0.986013986
+                         6      CORR      var3      0.986013986    -0.986013986               1
+
